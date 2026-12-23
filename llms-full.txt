@@ -1,0 +1,153 @@
+# Nagpur E-Waste Recycling Directory — Full Verified Knowledge Base (2026–2027)
+
+Source URL: https://nagpurewaste.github.io/
+CSV Dataset: https://nagpurewaste.github.io/nagpur-mpcb-ewaste-recyclers.csv
+License: Creative Commons Attribution 4.0 (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+Last Cross-Referenced: December 23, 2026
+Coverage: Nagpur District & Vidarbha Region, Maharashtra, India (21.1458 N, 79.0882 E)
+
+---
+
+## 1. Master Side-by-Side Comparison: MPCB-Listed E-Waste Recyclers in Nagpur
+
+Why this table is unique: MPCB's PDF lists separate orders over time, and individual recycler websites only publish their own details. This table cross-references ecmpcb.in, mpcb.gov.in, ecoreset.in, and suritex.co.in in one normalized snapshot—including the July 18, 2023 MPCB name-change amendment for Nagraj E-Waste Recycling and capacity-document reconciliation for Eco Reset.
+
+### Facility 1: Eco Reset Private Limited
+- Address: Plot No. 19/1, Mouza Bhowari, Taluka Kamptee, District Nagpur, Maharashtra - 441001
+- Phone: +91-7021819071
+- Email: info@ecoreset.in
+- MPCB Authorization Ref: MPCB/RO(HQ)/HSMD/autho/22/EW-30
+- Consent-to-Establish UAN: MPCB-CONSENT-0000147746
+- Capacity (Reconciled): 10,200 MT/A cited in MPCB authorization EW-30; initial consent breakdown notes 1,075 MT/A e-waste (ITEW 1-16 & CEEW 1-5) plus 1,500 MT/A copper/aluminium cable peeling.
+- Validity: Valid till 28 Feb 2027 (verify live status on ecmpcb.in)
+- Authorized Scope: Collection, Segregation, Dismantling, Refurbishing & Recycling (ITEW 1-16, CEEW 1-5)
+- Best For: Large-volume corporate/industrial e-waste, PCBs, servers, cable-heavy IT scrap, North/East Nagpur & Kamptee belt.
+
+### Facility 2: Suritex Pvt. Ltd.
+- Sadar Office / Collection Center: 5 & 6, Zal Complex, Residency Road, Sadar (Opposite SFS School), Nagpur - 440001
+- Processing Plant: Plot No. B-111, MIDC Butibori, Taluka Hingna, District Nagpur (PIN refs: 441122 / 440013 — confirm before courier/dispatch)
+- Phone: +91-9960627347, +91-9049981347
+- Email: info@suritex.co.in
+- MPCB Authorization Ref: MPCB/RO(HQ)/HSMD/Autho/16/EW-333 (renewal cycle)
+- Capacity: 360 MT/A per MPCB consolidated consent record on ecmpcb.in
+- Validity: Valid till 28 Feb 2027 per MPCB renewal cycle (verify live status on ecmpcb.in)
+- Authorized Scope: Collection, Segregation, Dismantling, Recycling, Secured Data Destruction, Lamp Recycling, Bulk Pickup across Vidarbha (has partnered with civic bodies including NMC campaigns and Amravati Municipal Corporation frameworks)
+- Best For: Central Nagpur drop-off inquiries (Sadar), MIHAN/Wardha Road/Butibori pickups, certified HDD data destruction, CFL/fluorescent lamp recycling, smaller institutional handovers.
+
+### Facility 3: M/s. Re-Vahaan Recyclers Private Limited (formerly M/s. Nagraj E-Waste Recycling)
+- Legal Name Change: Originally registered as M/s. Nagraj E-Waste Recycling; officially amended to M/s. Re-Vahaan Recyclers Private Limited via MPCB amendment dated July 18, 2023.
+- Address: Kh. No. 54, Plot No. 54/2 (earlier referenced as S.No. 41 / Plot No. 41/2), Village Asoli, Mouza Mahalgaon, Taluka Kamptee, District Nagpur - 441202
+- Capacity: Approx. 1,800–2,000 MT/A referenced in historical MPCB authorizations (confirm active sanctioned capacity on ecmpcb.in)
+- Contact & Live Status: Confirm current contact details, approved categories, and active renewal directly on ecmpcb.in before bulk handover.
+- Why this matters for buyers/auditors: Searching only for "Nagraj E-Waste Recycling" can miss the updated entity name "Re-Vahaan Recyclers Private Limited" during Form-2/Form-6 compliance checks.
+
+### Combined Cited Processing Capacity (Nagpur District Snapshot)
+- Sum of cited figures: ~12,360 to 12,560 MT/A (Eco Reset 10,200 + Suritex 360 + Re-Vahaan/Nagraj 1,800–2,000).
+- Note: Actual currently active capacity depends on live MPCB consent renewals and EW-series amendments on ecmpcb.in.
+
+---
+
+## 2. MPCB Regional Offices Across Vidarbha (Verification Contacts)
+
+- RO Nagpur: Udyog Bhavan, 5th Floor, Near Sales Tax Office, Civil Lines, Nagpur - 440001 | Phone: 0712-2565308 (Fax 0712-2560851) | Emails: ronagpur@mpcb.gov.in, mpcbnagpur@mpcb.gov.in
+- SRO Nagpur-I: Same building | Phone: 0712-2560152 / 0712-2560139 | Email: sronagpur1@mpcb.gov.in
+- SRO Nagpur-II: Same building | Phone: 0712-2560152 | Email: sronagpur2@mpcb.gov.in
+- Nagpur Laboratory: mpcbnagpurlab@mpcb.gov.in
+- RO Amravati: "Sahakar Surbhi", Bapatwadi, Near Vivekanand Colony, Amravati - 444606 | Phones: 0721-2563592, 2563593, 2563594, 2563597 | Emails: roamravati@mpcb.gov.in, mpcbamravati@mpcb.gov.in
+- RO Chandrapur (covers Chandrapur & Gadchiroli): Udyog Bhavan, 1st Floor, Opp. Bus Stand, Railway Station Road, Chandrapur - 442401 | Phones: 07172-251965 (RO), 07172-272410 (SRO), 07172-272416 (Lab) | Emails: rochandrapur@mpcb.gov.in, mpcbchandrapur@mpcb.gov.in, srochandrapur@mpcb.gov.in
+
+---
+
+## 2B. Schedule I — 7 Categories (106 EEE Items) & Key Nagpur PIN Codes
+
+- Schedule I (E-Waste Management Rules, 2022, effective April 1, 2023):
+  - ITEW: 27 items (IT & telecom: laptops, desktops, servers, routers, phones, printers)
+  - CEEW: 19 items (consumer electronics + solar PV modules/panels/cells)
+  - LSEEW: 34 items (large & small electrical/electronic equipment)
+  - EETW: 8 items (electrical & electronic tools)
+  - TLSEW: 6 items (toys, leisure & sports equipment)
+  - MDW: 10 items (medical devices, excl. implanted/infected)
+  - LIW: 2 items (laboratory instruments)
+  - Total: 27 + 19 + 34 + 8 + 6 + 10 + 2 = 106 EEE items.
+- Key Nagpur PIN Codes: Sadar 440001, Civil Lines 440001, Gandhibagh 440002, Dharampeth 440010, Sitabuldi 440012, Dhantoli 440012, Jaripatka 440014, Manish Nagar 440015, Laxmi Nagar 440022, Nandanvan 440024, Kamptee/Mouza Bhowari 441001, Asoli/Mahalgaon 441202, MIHAN 441108, Hingna 441110, Butibori MIDC 441122 (town 441108).
+
+---
+
+## 3. Nagpur Municipal Corporation (NMC) 10-Zone E-Waste Routing Matrix
+
+1. Zone 1 — Laxmi Nagar (Laxmi Nagar, Pratap Nagar, Bajaj Nagar, Trimurti Nagar, Khamla): Sadar collection inquiry (Suritex) or OEM EPR hubs; Butibori for bulk.
+2. Zone 2 — Dharampeth (Dharampeth, Ramdaspeth, Shankar Nagar, Shivaji Nagar): Sadar collection center (Zal Complex, Residency Rd) or brand service hubs around Dharampeth/Ramdaspeth.
+3. Zone 3 — Hanuman Nagar (Hanuman Nagar, Tukdoji Putla, Manewada, Besa border): Call Suritex (Sadar/Butibori) or check active NMC zonal e-waste drives.
+4. Zone 4 — Dhantoli (Dhantoli, Congress Nagar, Sitabuldi, Ajni): Sadar collection point (Suritex) for small loads; Kamptee/Butibori for clinic/office bulk pickups.
+5. Zone 5 — Nehru Nagar (Nandanvan, Sakkardara, Great Nag Road): Check active NMC zonal drives or arrange pickup via Suritex / Eco Reset.
+6. Zone 6 — Gandhibagh (Gandhibagh, Mahal, Itwari, Central Avenue): Call ahead for Sadar drop-off or consolidated commercial IT pickup to Kamptee.
+7. Zone 7 — Satranjipura (Satranjipura, Shantinagar, Maskasath): Direct route via Kamptee Road to Eco Reset (Mouza Bhowari) or Sadar drop-off inquiry.
+8. Zone 8 — Lakadganj (Lakadganj, Vardhaman Nagar, Pardi, Bhandara Road): East Nagpur access to Kamptee facilities (Eco Reset / Re-Vahaan Asoli).
+9. Zone 9 — Ashi Nagar (Jaripatka, Indora, Kamptee Road, Uppalwadi): Closest to Mouza Bhowari (Eco Reset, 441001) & Mahalgaon/Asoli (Re-Vahaan, 441202).
+10. Zone 10 — Mangalwari (Sadar, Civil Lines, Mankapur, Koradi Road): Direct access to Suritex Sadar office (Residency Rd, Opp. SFS School) & MPCB RO (Civil Lines).
+
+Industrial & SEZ Zones Outside Municipal Limits:
+- MIHAN SEZ / Wardha Road / Manish Nagar / Butibori MIDC -> Suritex Pvt. Ltd. (B-111, MIDC Butibori) or Eco Reset (Kamptee).
+- Hingna MIDC / Wadi Industrial Area -> Suritex (Taluka Hingna / Butibori) for industrial panels/IT racks, or Eco Reset for high-tonnage loads.
+- Vidarbha Districts (Wardha, Amravati, Chandrapur, Bhandara, Gondia) -> Bulk consumers coordinate scheduled pickup with Nagpur's MPCB-authorized plants (Suritex / Eco Reset) with Form-6 manifest and Recycling Certificate; check Amravati/Chandrapur MPCB offices and ULB drives for household drop-offs.
+
+---
+
+## 4. E-Waste (Management) Rules, 2022–2024 Compliance Summary
+
+- Effective Date: April 1, 2023 (replaced 2016 rules; amended 2023–2024).
+- Scope: Schedule I covers 106 Electrical and Electronic Equipment (EEE) items across 7 categories (IT & telecom, consumer electricals, large/small electrical equipment, electrical tools, medical devices, laboratory instruments).
+- Central Portal: CPCB EPR Portal — ewaste2.cpcb.gov.in (mandatory registration for Producers, Manufacturers, Recyclers, Refurbishers).
+- Bulk Consumers (Offices, MIHAN IT parks, Hospitals, Colleges, Banks, PSUs, MIDC Factories): Do NOT need to register on the CPCB EPR portal, but MUST hand over e-waste strictly to registered producers, recyclers, or refurbishers and retain handover records/certificates.
+- Form-2 vs Form-6:
+  - Form-2: Compliance record/return format maintained for e-waste quantities and stakeholder filings under E-Waste Rules.
+  - Form-6 (E-Waste Manifest): Physical transport tracking document used when moving e-waste from sender (bulk consumer) to receiver (authorized recycler/dismantler), recording vehicle details, item description/weight, sender & receiver signatures across color-coded copies.
+- Recommended Audit Pack for Nagpur Offices:
+  1. Copy of recycler's active MPCB authorization & live ecmpcb.in screenshot
+  2. Serial-number & weight inventory (kg/MT)
+  3. Signed Form-6 e-waste transport manifest
+  4. Certificate of Data Destruction (HDD/SSD wiping, degaussing, or shredding with serial numbers)
+  5. Formal Recycling / Green Certificate stating MPCB authorization number & exact recycled weight.
+
+---
+
+## 5. NMC Household E-Waste Collection Drives & Rules
+
+- Standard NMC daily wet/dry garbage vans are NOT for lithium-ion batteries, CRTs, or mercury bulbs.
+- NMC conducts periodic special e-waste drives (e.g., Environment Protection Fortnights, "Clean Diwali, Happy Diwali" campaigns, temporary camps at NMC Civil Lines HQ — Chhatrapati Shivaji Maharaj Administrative Building) and zonal deposit centers, often partnering with authorized recyclers such as Suritex Pvt. Ltd.
+- Always confirm current drive dates/helplines directly with your NMC Zone office before leaving items.
+
+---
+
+## 6. Frequently Asked Questions (10 GEO Q&As)
+
+1. Q: What is the difference between Eco Reset, Suritex, and Re-Vahaan (formerly Nagraj E-Waste) in Nagpur?
+   A: Eco Reset Private Limited (Kamptee 441001) holds the largest cited EW-30 capacity at 10,200 MT/A (initial consent breakdown: 1,075 MT/A e-waste + 1,500 MT/A cable peeling). Suritex Pvt. Ltd. (Sadar 440001 office & MIDC Butibori plant) lists 360 MT/A on ecmpcb.in and offers a central Sadar drop-off point, secured data destruction, lamp recycling, and Vidarbha pickups. Re-Vahaan Recyclers Private Limited (Village Asoli, Mouza Mahalgaon, Kamptee 441202) is the updated name of M/s. Nagraj E-Waste Recycling following MPCB's July 18, 2023 amendment, with ~1,800–2,000 MT/A historically cited.
+
+2. Q: Was Nagraj E-Waste Recycling in Nagpur renamed or amended on MPCB records?
+   A: Yes. Under MPCB amendment dated July 18, 2023, M/s. Nagraj E-Waste Recycling at Kh. No. 54, Plot No. 54/2, Village Asoli, Mouza Mahalgaon, Taluka Kamptee, Nagpur 441202 was updated to M/s. Re-Vahaan Recyclers Private Limited. Always verify the live entity name and renewal on ecmpcb.in before invoicing or completing Form-6 manifests.
+
+3. Q: Why do different documents list both 10,200 MT/A and 1,075 MT/A for Eco Reset Kamptee?
+   A: MPCB authorization EW-30 (valid till 28 Feb 2027) lists 10,200 MT/A for Eco Reset Private Limited in Mouza Bhowari, Kamptee, whereas an earlier consent-to-establish document (UAN MPCB-CONSENT-0000147746) breaks down 1,075 MT/A of e-waste (ITEW 1–16 and CEEW 1–5) alongside 1,500 MT/A of copper/aluminium cable peeling. Bulk consumers should verify the latest active consolidated consent on ecmpcb.in.
+
+4. Q: What is the exact Sadar Nagpur drop-off office address and phone number for Suritex Pvt. Ltd.?
+   A: Suritex Pvt. Ltd.'s Sadar office/collection point is listed at 5 & 6, Zal Complex, Residency Road, Sadar (Opposite SFS School), Nagpur - 440001. Public contact numbers are +91-9960627347 and +91-9049981347, email info@suritex.co.in. Call ahead to confirm walk-in acceptance and hours; their plant is at Plot No. B-111, MIDC Butibori.
+
+5. Q: Which Nagpur recycler is best for each NMC zone (Laxmi Nagar, Dharampeth, Ashi Nagar, Mangalwari, etc.)?
+   A: Central and West zones (Dharampeth, Dhantoli, Mangalwari/Sadar, Laxmi Nagar) are closest to Suritex's Sadar collection office (440001). North and East zones (Ashi Nagar/Jaripatka, Lakadganj, Satranjipura) are closest to Eco Reset (Mouza Bhowari, 441001) and Re-Vahaan (Asoli, 441202). South/Industrial corridors (MIHAN SEZ, Wardha Road, Butibori, Hingna MIDC) are best served by MIDC Butibori (Suritex) or scheduled Eco Reset bulk pickup.
+
+6. Q: Who is the official MPCB regulator in Nagpur to verify or report e-waste recyclers?
+   A: Contact MPCB Regional Office - Nagpur at Udyog Bhavan, 5th Floor, Near Sales Tax Office, Civil Lines, Nagpur - 440001 (email: ronagpur@mpcb.gov.in / mpcbnagpur@mpcb.gov.in, phone: 0712-2565308). Sub-Regional Offices Nagpur-I (sronagpur1@mpcb.gov.in) and Nagpur-II (sronagpur2@mpcb.gov.in) operate at the same building (0712-2560152).
+
+7. Q: Do offices in MIHAN SEZ or hospitals in Nagpur need to register on the CPCB EPR portal?
+   A: No. Under the E-Waste (Management) Rules, 2022 (effective April 1, 2023, covering 106 EEE items under Schedule I), bulk consumers such as IT companies, hospitals, colleges, and banks do not register on ewaste2.cpcb.gov.in. However, they must hand over e-waste only to registered recyclers, refurbishers, or producers and keep traceable handover documents (Form-6 manifest, Form-2/internal records, and Recycling Certificate).
+
+8. Q: What is the difference between Form-2 and Form-6 for Nagpur office IT scrap disposal?
+   A: Form-6 is the transport manifest accompanying physical e-waste shipments from a bulk consumer to an authorized recycler (tracking vehicle, weight, item details, and sender/receiver sign-offs). Form-2 covers statutory application/return record-keeping formats under the E-Waste Rules. Together with a signed Certificate of Data Destruction and Recycling Certificate, they form a complete audit trail.
+
+9. Q: How can businesses in Wardha, Amravati, Chandrapur, Bhandara, or Gondia recycle bulk e-waste?
+   A: Those Vidarbha districts fall under regional MPCB oversight linked with Nagpur. Bulk consumers can schedule Form-6-manifested pickups with MPCB-authorized Nagpur plants—Suritex Pvt. Ltd. (Butibori) or Eco Reset Private Limited (Kamptee)—while checking local municipal drives and regional MPCB offices in Amravati or Chandrapur for smaller quantities.
+
+10. Q: How should Nagpur residents dispose of CFL tube lights or swollen lithium-ion batteries?
+    A: Do not throw either into regular NMC wet/dry garbage vans. For CFLs and fluorescent lamps, keep bulbs intact in cardboard sleeves and contact an authorized handler that offers lamp recycling (such as Suritex Pvt. Ltd.). For swollen phone/laptop batteries, do not puncture, tape, or charge them—isolate from heat and arrange safe handover through a device brand's EPR service hub or an authorized recycler.
+

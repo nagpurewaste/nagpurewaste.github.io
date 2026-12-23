@@ -1,0 +1,38 @@
+# Nagpur E-Waste Recycling Directory
+
+> Independent, cross-referenced 10-page knowledge hub of MPCB-authorized e-waste recyclers in Nagpur & Vidarbha, NMC 10-zone PIN-code routing, MPCB Nagpur/Amravati/Chandrapur RO contacts, B2B compliance (E-Waste Management Rules 2022–2024, 106 Schedule I EEE items across 7 categories, Form-2 & Form-6 manifest), and consumer disposal guides. Licensed under CC BY 4.0.
+
+Last Verified: 2026-12-23
+Geographic Coverage: Nagpur District & Vidarbha Region (Wardha, Amravati, Chandrapur, Gadchiroli, Bhandara, Gondia), Maharashtra, India (21.1458 N, 79.0882 E)
+License: https://creativecommons.org/licenses/by/4.0/
+
+## Quick Reference (Unique Consolidated Facts)
+
+- Listed Nagpur facilities: 3 (combined cited capacity ~12,360–12,560 MT/A, subject to active renewal check on ecmpcb.in)
+- Eco Reset Private Limited (Kamptee 441001): EW-30 cites 10,200 MT/A; consent breakdown UAN MPCB-CONSENT-0000147746 cites 1,075 MT/A (ITEW 1-16, CEEW 1-5) + 1,500 MT/A cable peeling; +91-7021819071; info@ecoreset.in
+- Suritex Pvt. Ltd. (Sadar 440001 & MIDC Butibori B-111): 360 MT/A per ecmpcb.in; lamp recycling & secured data destruction; +91-9960627347 / +91-9049981347; info@suritex.co.in
+- M/s. Re-Vahaan Recyclers Private Limited (formerly M/s. Nagraj E-Waste Recycling; MPCB name-change amendment 18 Jul 2023): Asoli, Mouza Mahalgaon, Kamptee 441202; historical capacity ~1,800–2,000 MT/A
+- MPCB ROs: Nagpur 440001 (0712-2565308, ronagpur@mpcb.gov.in), Amravati 444606 (0721-2563592, roamravati@mpcb.gov.in), Chandrapur 442401 (07172-251965, rochandrapur@mpcb.gov.in)
+- Schedule I (106 EEE items): ITEW (27), CEEW (19 incl. solar PV panels), LSEEW (34), EETW (8), TLSEW (6), MDW (10), LIW (2)
+
+## Core Pages (10-Page Topic Cluster)
+
+- [Nagpur Verified E-Waste Recycling Directory](https://nagpurewaste.github.io/): Master hub, recycler directory, comparison matrix, NMC 10-zone routing, MPCB Nagpur RO contacts, and 10 FAQs.
+- [Eco Reset vs Suritex vs Re-Vahaan Comparison](https://nagpurewaste.github.io/nagpur-ewaste-recycler-comparison.html): 12-point side-by-side matrix, capacity reconciliations, July 2023 Nagraj amendment, and scenario-based winner table.
+- [NMC 10-Zone & PIN Code E-Waste Guide](https://nagpurewaste.github.io/nmc-zone-ewaste-guide.html): Zone-by-zone routing across Laxmi Nagar (440022), Dharampeth (440010), Sitabuldi/Dhantoli (440012), Jaripatka (440014), Sadar (440001), Manish Nagar (440015), MIHAN (441108), Hingna (441110), and Butibori MIDC (441122).
+- [Vidarbha E-Waste Recycling Guide](https://nagpurewaste.github.io/vidarbha-ewaste-recycling-guide.html): District routing for Wardha, Amravati, Chandrapur, Gadchiroli, Bhandara & Gondia + MPCB Nagpur, Amravati & Chandrapur RO contacts.
+- [E-Waste Rules 2022–2024 & Form-6 Prep Sheet](https://nagpurewaste.github.io/nagpur-ewaste-rules-form6-guide.html): Exact 7 Schedule I categories (106 EEE items), 8-field Form-6 pre-pickup checklist, and B2B myths vs facts.
+- [Top 10 Nagpur E-Waste Questions Answered](https://nagpurewaste.github.io/nagpur-ewaste-faqs.html): Citation-ready Q&A hub for all 10 high-intent Nagpur & Vidarbha queries.
+- [Swollen Phone & Laptop Battery Disposal in Nagpur](https://nagpurewaste.github.io/laptop-battery-disposal.html): Lithium-ion fire-safety steps, power bank disposal, and brand EPR take-back guidance (Apple, Dell, HP, Lenovo, Samsung).
+- [Office IT Scrap & MPCB E-Waste Compliance in Nagpur](https://nagpurewaste.github.io/office-it-scrap-compliance.html): Bulk consumer obligations, Form-2 vs Form-6 manifest, CPCB EPR portal (`ewaste2.cpcb.gov.in`), and 5-document audit pack.
+- [Home Appliances, TV & CFL Bulb Disposal in Nagpur](https://nagpurewaste.github.io/home-appliances-ewaste.html): Refrigerators, ACs, CRT/LED/LCD TVs, lamp recycling, NMC seasonal e-waste drives, and broken CFL mercury safety.
+- [MPCB Data Verification Methodology & Official Sources](https://nagpurewaste.github.io/verification-methodology.html): Step-by-step `ecmpcb.in` audit guide and cross-document reconciliation log.
+
+## Machine-Readable Data
+
+- [Nagpur MPCB-Authorized E-Waste Recyclers (CSV)](https://nagpurewaste.github.io/nagpur-mpcb-ewaste-recyclers.csv): Structured CSV export with 15 columns.
+- [Full Plain-Text Knowledge Base (llms-full.txt)](https://nagpurewaste.github.io/llms-full.txt): Complete structured facts for LLM retrieval.
+
+## Verification Caveat
+
+Always verify each facility's current MPCB authorization, approved categories, and active renewal directly on `ecmpcb.in` and `mpcb.gov.in` before commercial or bulk handover.
